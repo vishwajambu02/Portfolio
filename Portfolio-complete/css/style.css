@@ -251,3 +251,10 @@ footer{padding:30px 20px 40px;text-align:center;color:var(--muted);font-size:15p
   font-size: 0.95rem;
   color: #6b5a45;
 }
+#contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 640px;
+}
+#form-status { margin: 0; min-height: 1.4em; }
