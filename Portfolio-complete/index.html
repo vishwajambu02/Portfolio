@@ -3,9 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Vishwa Jambu - Full-Stack Web Developer and B.Tech CSE student at Parul University.">
+  <meta name="description" content="Vishwa Jambu, Full Stack Developer building AI-powered web apps. B.Tech CSE student at Parul University, Vadodara, available for internships.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vishwa Jambu | Full Stack Developer">
+  <meta property="og:description" content="AI-powered web applications. Available for internships.">
   <meta name="theme-color" content="#FBF6EC">
-  <title>Vishwa Jambu | Full-Stack Web Developer</title>
+  <title>Vishwa Jambu | Full Stack Developer, AI-Powered Web Apps</title>
   <!-- Adds the "js" class before the page paints, so animations never flash -->
   <script>
     document.documentElement.classList.add("js");
@@ -63,10 +66,11 @@
           <span class="line"><span class="word shimmer" style="--d:2"><em>Vishwa Jambu</em></span></span>
         </h1>
         <p class="role" data-anim style="--d:3">I'm a <span class="typed" id="typed">Full Stack Web Developer</span><span class="cursor" aria-hidden="true"></span></p>
-        <p class="intro" data-anim style="--d:4">B.Tech Computer Science student at Parul University. I build and deploy web apps with Flask, Node.js, React and PostgreSQL.</p>
+        <p class="intro" data-anim style="--d:4">B.Tech Computer Science student at Parul University. I build and deploy AI-powered web applications, from the interface to the database.</p>
         <div class="buttons" data-anim style="--d:5">
-          <a class="button magnetic" href="resume.pdf" target="_blank" rel="noopener">View Resume</a>
+          <a class="button magnetic" href="#projects">View Projects</a>
           <a class="button outline magnetic" href="resume.pdf" download="Vishwa-Jambu-Resume.pdf">Download Resume</a>
+          <a class="button outline magnetic" href="https://github.com/vishwajambu02" target="_blank" rel="noopener">GitHub</a>
         </div>
         <div class="links" data-anim style="--d:6">
           <a href="mailto:vishwaj@myyahoo.com">vishwaj@myyahoo.com</a>
@@ -102,40 +106,57 @@
     <section id="skills" class="reveal">
       <h2>Skills</h2>
 
-      <h3>Programming Languages</h3>
+      <h3>Programming</h3>
       <ul class="tiles">
         <li><img src="images/icons/javascript.svg" alt="">JavaScript</li>
         <li><img src="images/icons/python.svg" alt="">Python</li>
         <li><img src="images/icons/java.svg" alt="">Java</li>
         <li><img src="images/icons/c.svg" alt="">C</li>
         <li><img src="images/icons/cplusplus.svg" alt="">C++</li>
-        <li><img src="images/icons/html5.svg" alt="">HTML5</li>
-        <li><img src="images/icons/css3.svg" alt="">CSS3</li>
       </ul>
 
-      <h3>Frontend and Backend</h3>
+      <h3>Frontend</h3>
       <ul class="tiles">
         <li><img src="images/icons/react.svg" alt="">React.js</li>
+        <li><img src="images/icons/html5.svg" alt="">HTML5</li>
+        <li><img src="images/icons/css3.svg" alt="">CSS3</li>
         <li><img src="images/icons/tailwindcss.svg" alt="">Tailwind CSS</li>
         <li><img src="images/icons/vitejs.svg" alt="">Vite</li>
+      </ul>
+
+      <h3>Backend</h3>
+      <ul class="tiles">
         <li><img src="images/icons/nodejs.svg" alt="">Node.js</li>
         <li><img src="images/icons/express.svg" alt="">Express.js</li>
         <li><img src="images/icons/flask.svg" alt="">Flask</li>
       </ul>
 
-      <h3>Databases, Cloud and Tools</h3>
+      <h3>Databases</h3>
       <ul class="tiles">
         <li><img src="images/icons/postgresql.svg" alt="">PostgreSQL</li>
-        <li><img src="images/icons/mysql.svg" alt="">MySQL</li>
         <li><img src="images/icons/mongodb.svg" alt="">MongoDB</li>
+        <li><img src="images/icons/mysql.svg" alt="">MySQL</li>
         <li><img src="images/icons/firebase.svg" alt="">Firebase</li>
+      </ul>
+
+      <h3>AI Integration</h3>
+      <ul class="tiles">
+        <li>Gemini API</li>
+        <li>Pollinations.ai</li>
+        <li>Prompt Engineering</li>
+      </ul>
+
+      <h3>Cloud, Deployment and Tools</h3>
+      <ul class="tiles">
+        <li><img src="images/icons/amazonwebservices.svg" alt="">AWS (Beginner)</li>
         <li><img src="images/icons/git.svg" alt="">Git</li>
         <li><img src="images/icons/github.svg" alt="">GitHub</li>
         <li><img src="images/icons/vscode.svg" alt="">VS Code</li>
-        <li><img src="images/icons/amazonwebservices.svg" alt="">AWS (Beginner)</li>
+        <li>Render</li>
+        <li>CI/CD</li>
       </ul>
 
-      <p class="more"><strong>Also:</strong> REST APIs, CI/CD, Render, Google Gemini API, Pollinations.ai, Prompt-Based Pipelines, Gunicorn, APScheduler, Brevo, Chart.js, Data Structures &amp; Algorithms, System Design</p>
+      <p class="more"><strong>Also:</strong> REST APIs, Gunicorn, APScheduler, Brevo, Chart.js, Data Structures &amp; Algorithms, System Design</p>
     </section>
 
     <section id="projects" class="reveal">
@@ -150,9 +171,8 @@
             <figure>
               <a class="browser" href="images/newscore.jpg" target="_blank" rel="noopener">
                 <span class="browser-bar"><i></i><i></i><i></i></span>
-                <img class="shot" src="images/newscore.jpg" alt="NewsCore main page">
+                <img class="shot" loading="lazy" src="images/newscore.jpg" alt="NewsCore main page">
               </a>
-              <figcaption>Main page</figcaption>
             </figure>
           </div>
           <div class="project-info">
@@ -176,7 +196,7 @@
             <figure>
               <a class="browser" href="images/newscore-admin.jpg" target="_blank" rel="noopener">
                 <span class="browser-bar"><i></i><i></i><i></i></span>
-                <img class="shot" src="images/newscore-admin.jpg" alt="NewsCore admin dashboard">
+                <img class="shot" loading="lazy" src="images/newscore-admin.jpg" alt="NewsCore admin dashboard">
               </a>
               <figcaption>Admin dashboard</figcaption>
             </figure>
@@ -197,7 +217,7 @@
             <figure>
               <a class="browser" href="images/dailydrape.jpg" target="_blank" rel="noopener">
                 <span class="browser-bar"><i></i><i></i><i></i></span>
-                <img class="shot" src="images/dailydrape.jpg" alt="Daily Drape login page">
+                <img class="shot" loading="lazy" src="images/dailydrape.jpg" alt="Daily Drape login page">
               </a>
             </figure>
           </div>
@@ -238,11 +258,6 @@
         <div>
           <h3>Certifications</h3>
           <div class="card item">
-            <span class="year">2026</span>
-            <h4>AWS Community Day Participant</h4>
-            <p>Amazon Web Services</p>
-          </div>
-          <div class="card item">
             <span class="year">2025</span>
             <h4>Introduction to Microsoft Azure &amp; Cloud Computing</h4>
             <p>Parul University, Value Added Course</p>
@@ -253,14 +268,25 @@
             <p>Parul University, Value Added Course</p>
           </div>
 
+          <h3>Events &amp; Participation</h3>
+          <div class="card item">
+            <span class="year">2026</span>
+            <h4>AWS Community Day</h4>
+            <p>Participant, learning about AWS and cloud practices.</p>
+          </div>
+
           <h3>Key Achievements</h3>
           <div class="card item">
-            <h4>Two live web applications</h4>
-            <p>Built and deployed NewsCore and Daily Drape.</p>
+            <h4>Two deployed full-stack applications</h4>
+            <p>NewsCore and Daily Drape, both live on Render.</p>
           </div>
           <div class="card item">
-            <h4>AWS Community Day</h4>
-            <p>Attended to learn about AWS and cloud practices.</p>
+            <h4>13,000+ articles collected</h4>
+            <p>Through NewsCore, from 20 news sources.</p>
+          </div>
+          <div class="card item">
+            <h4>AI and authentication in production</h4>
+            <p>Gemini API summaries, email OTP login and admin analytics.</p>
           </div>
         </div>
       </div>
@@ -279,6 +305,9 @@
           </div>
           <div class="card info">
             <div><small>Location</small>Vadodara, Gujarat, India</div>
+          </div>
+          <div class="card info">
+            <div><small>Profiles</small><a href="https://www.linkedin.com/in/vishwa-jambu-7a007039b/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/vishwajambu02" target="_blank" rel="noopener">GitHub</a></div>
           </div>
           <div class="buttons">
             <a class="button magnetic" href="resume.pdf" target="_blank" rel="noopener">View Resume</a>
