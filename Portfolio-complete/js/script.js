@@ -187,7 +187,7 @@ document.querySelectorAll(".copy").forEach(function (btn) {
   });
 });
 
-// ---------- Contact form: send without leaving the page ----------
+// ---------- Contact form (Web3Forms): send without leaving the page ----------
 const form = document.getElementById("contact-form");
 const statusEl = document.getElementById("form-status");
 const sendBtn = document.getElementById("send-btn");
@@ -195,6 +195,7 @@ const sendBtn = document.getElementById("send-btn");
 if (form) {
   form.addEventListener("submit", function (e) {
     e.preventDefault();
+    statusEl.className = "";
     statusEl.textContent = "Sending...";
     if (sendBtn) sendBtn.disabled = true;
 
@@ -207,9 +208,11 @@ if (form) {
     }).then(function (data) {
       if (!data.success) throw new Error(data.message || "Unknown error");
       form.reset();
+      statusEl.className = "ok";
       statusEl.textContent = "Message sent. I'll reply soon.";
     }).catch(function (err) {
       console.error("Web3Forms error:", err);
+      statusEl.className = "err";
       statusEl.textContent = "Could not send: " + err.message;
     }).finally(function () {
       if (sendBtn) sendBtn.disabled = false;
