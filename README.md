@@ -6,7 +6,7 @@
 
 <br/>
 
-[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit-8B5E3C?style=for-the-badge&logo=render&logoColor=white)](https://portfolio-2-olk0.onrender.com)
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit-8B5E3C?style=for-the-badge&logo=render&logoColor=white)](https://portfolio-gqcj.onrender.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-6F4E37?style=for-the-badge)](https://www.linkedin.com/in/vishwa-jambu-7a007039b/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-3E2723?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vishwajambu02)
 [![Email](https://img.shields.io/badge/Email-Write-A67B5B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vishwajambu66@gmail.com)
@@ -29,7 +29,7 @@ I'm a Computer Science & Engineering student at Parul University, Vadodara, with
 - 🚀 Projects with screenshots, live demos and source code
 - 📊 NewsCore results with its admin dashboard
 - 🎓 Education, certifications and achievements
-- ✉️ Contact form that sends messages to my email
+- ✉️ Contact form powered by Web3Forms, with messages delivered to my inbox
 
 ## 🛠️ Skills
 
@@ -58,6 +58,15 @@ I'm a Computer Science & Engineering student at Parul University, Vadodara, with
 |---|---|
 | ![NewsCore main page](images/newscore.jpg) | ![NewsCore admin dashboard](images/newscore-admin.jpg) |
 
+## 🧱 Tech Stack
+
+| Layer | Technology |
+|---|---|
+| Website | HTML, CSS, vanilla JavaScript |
+| Contact form | [Web3Forms](https://web3forms.com) |
+| Hosting | Render (Static Site) |
+| Version control | Git and GitHub |
+
 ## 📁 Folder Structure
 
 ```
@@ -65,7 +74,7 @@ Portfolio/
 ├── index.html
 ├── resume.pdf
 ├── css/
-│   ├── style.css       # main design
+│   ├── style.css       # main design and contact form
 │   └── projects.css    # projects section
 ├── js/
 │   └── script.js       # animations, menu and contact form
@@ -81,9 +90,23 @@ cd Portfolio
 
 Then open `index.html` in your browser.
 
+> The contact form will not send messages locally, because the Web3Forms key is only injected during the Render build. To test it, temporarily replace `__WEB3FORMS_KEY__` in `index.html` with your own key, and do not commit it.
+
 ## 🌐 Deployment
 
-Hosted as a **Static Site** on Render, with no build command and `.` as the publish directory.
+Hosted as a **Static Site** on Render.
+
+The contact form uses Web3Forms. The access key is stored as a Render environment variable named `WEB3FORMS_KEY` and is injected into `index.html` at build time, replacing the `__WEB3FORMS_KEY__` placeholder. Build command on Render:
+
+```bash
+find . -name "index.html" -not -path "./node_modules/*" -exec sed -i "s/__WEB3FORMS_KEY__/$WEB3FORMS_KEY/g" {} +
+```
+
+Publish directory: `.`
+
+## 📬 Contact
+
+Have an internship or a project in mind? Use the contact form on the [live portfolio](https://portfolio-gqcj.onrender.com) or email me at [vishwajambu66@gmail.com](mailto:vishwajambu66@gmail.com).
 
 <div align="center">
 
