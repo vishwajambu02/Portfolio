@@ -187,103 +187,100 @@ footer{padding:30px 20px 40px;text-align:center;color:var(--muted);font-size:15p
   .js [data-anim],.js .reveal,.js h1 .word,.tiles li{opacity:1!important;transform:none!important}
   html{scroll-behavior:auto}
 }
-/* ---------- Contact form ---------- */
+/* ---------- Contact form ----------
+   Paste this at the very END of css/style.css.
+   Delete any older #contact-form / #send-btn / #form-status blocks first. */
+
 #contact-form {
   display: flex;
   flex-direction: column;
-  gap: 14px;
-  max-width: 640px;
+  gap: 16px;
 }
 
 #contact-form input[type="text"],
 #contact-form input[type="email"],
 #contact-form textarea {
   width: 100%;
-  padding: 16px 18px;
+  padding: 18px 22px;
   font: inherit;
   font-size: 1rem;
-  color: #3a2e22;
-  background: #fbf6ec;
-  border: 1px solid #e0cba8;
-  border-radius: 14px;
+  color: #3a2a1a;
+  background: #fffaf2;
+  border: 1px solid #e3cfa9;
+  border-radius: 22px;
   outline: none;
-  transition: border-color 0.2s, box-shadow 0.2s;
+  transition: border-color 0.25s, box-shadow 0.25s, transform 0.25s, background 0.25s;
 }
 
 #contact-form textarea {
-  min-height: 160px;
+  min-height: 170px;
   resize: vertical;
 }
 
-#contact-form input:focus,
-#contact-form textarea:focus {
+#contact-form input[type="text"]:hover,
+#contact-form input[type="email"]:hover,
+#contact-form textarea:hover {
   border-color: #c8863a;
-  box-shadow: 0 0 0 3px rgba(200, 134, 58, 0.18);
 }
 
-#contact-form button[type="submit"] {
-  align-self: flex-start;
-  padding: 14px 32px;
-  font: inherit;
-  font-weight: 600;
-  color: #fff;
-  background: #c8863a;
-  border: none;
-  border-radius: 999px;
-  cursor: pointer;
-  transition: transform 0.15s, background 0.2s, opacity 0.2s;
-}
-
-#contact-form button[type="submit"]:hover {
-  background: #b57428;
+#contact-form input[type="text"]:focus,
+#contact-form input[type="email"]:focus,
+#contact-form textarea:focus {
+  background: #fff;
+  border-color: #7a4a21;
+  box-shadow: 0 0 0 4px rgba(122, 74, 33, 0.12);
   transform: translateY(-2px);
 }
 
-#contact-form button[type="submit"]:disabled {
+/* Send button: same dark brown as "View Resume" */
+#contact-form #send-btn {
+  align-self: flex-start;
+  padding: 16px 38px;
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: #7a4a21;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(122, 74, 33, 0.25);
+  transition: background 0.25s, box-shadow 0.25s, transform 0.25s, opacity 0.25s;
+}
+
+#contact-form #send-btn:hover {
+  background: #5e3616;
+  box-shadow: 0 12px 26px rgba(122, 74, 33, 0.35);
+  transform: translateY(-3px);
+}
+
+#contact-form #send-btn:active { transform: translateY(0); }
+
+#contact-form #send-btn:disabled {
   opacity: 0.6;
   cursor: not-allowed;
   transform: none;
 }
 
+/* Status message */
 #form-status {
   margin: 0;
   min-height: 1.4em;
   font-size: 0.95rem;
   color: #6b5a45;
 }
-#contact-form {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  max-width: 640px;
-}
-#form-status { margin: 0; min-height: 1.4em; }
-/* ---------- Contact form ---------- */
-#contact-form {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
+#form-status.ok  { color: #2f7a3e; }
+#form-status.err { color: #b3382c; }
+
+/* Fields slide in one after another when the section appears */
+@keyframes formIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
 }
 
-#contact-form textarea {
-  min-height: 160px;
-  resize: vertical;
+#contact.in #contact-form > * {
+  animation: formIn 0.6s ease backwards;
 }
-
-#contact-form #send-btn {
-  align-self: flex-start;
-  border: none;
-  font: inherit;
-  cursor: pointer;
-}
-
-#contact-form #send-btn:disabled {
-  opacity: 0.6;
-  cursor: not-allowed;
-}
-
-#form-status {
-  margin: 0;
-  min-height: 1.4em;
-  font-size: 0.95rem;
-}
+#contact.in #contact-form > :nth-child(4) { animation-delay: 0.05s; }
+#contact.in #contact-form > :nth-child(5) { animation-delay: 0.15s; }
+#contact.in #contact-form > :nth-child(6) { animation-delay: 0.25s; }
+#contact.in #contact-form > :nth-child(8) { animation-delay: 0.35s; }
