@@ -200,6 +200,10 @@ if (form) {
       body: new FormData(form)
     }).then(function (r) {
       if (!r.ok) throw new Error();
+      return r.json();
+    }).then(function (data) {
+      // FormSubmit can answer 200 OK but still refuse the message
+      if (String(data.success) !== "true") throw new Error(data.message);
       form.reset();
       statusEl.textContent = "Message sent. I'll reply soon.";
     }).catch(function () {
