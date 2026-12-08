@@ -188,7 +188,6 @@ document.querySelectorAll(".copy").forEach(function (btn) {
 });
 
 // ---------- Contact form: send without leaving the page ----------
-// ---------- Contact form: send without leaving the page ----------
 const form = document.getElementById("contact-form");
 const statusEl = document.getElementById("form-status");
 const sendBtn = document.getElementById("send-btn");
@@ -196,14 +195,6 @@ const sendBtn = document.getElementById("send-btn");
 if (form) {
   form.addEventListener("submit", function (e) {
     e.preventDefault();
-
-    const keyField = form.querySelector('[name="access_key"]');
-    if (!keyField || !keyField.value || keyField.value.indexOf("__WEB3FORMS_KEY__") !== -1) {
-      statusEl.textContent = "Setup error: access key is missing.";
-      console.error("Web3Forms access key was not replaced. Check the build command or paste the key directly.");
-      return;
-    }
-
     statusEl.textContent = "Sending...";
     if (sendBtn) sendBtn.disabled = true;
 
@@ -219,7 +210,7 @@ if (form) {
       statusEl.textContent = "Message sent. I'll reply soon.";
     }).catch(function (err) {
       console.error("Web3Forms error:", err);
-      statusEl.textContent = "Could not send: " + err.message + ". Please email me directly.";
+      statusEl.textContent = "Could not send: " + err.message;
     }).finally(function () {
       if (sendBtn) sendBtn.disabled = false;
     });
