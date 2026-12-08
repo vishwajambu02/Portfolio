@@ -188,26 +188,40 @@ document.querySelectorAll(".copy").forEach(function (btn) {
 });
 
 // ---------- Contact form: send without leaving the page ----------
+// ---------- Contact form: send without leaving the page ----------
 const form = document.getElementById("contact-form");
 const statusEl = document.getElementById("form-status");
+const sendBtn = document.getElementById("send-btn");
+
 if (form) {
   form.addEventListener("submit", function (e) {
     e.preventDefault();
+
+    const keyField = form.querySelector('[name="access_key"]');
+    if (!keyField || !keyField.value || keyField.value.indexOf("__WEB3FORMS_KEY__") !== -1) {
+      statusEl.textContent = "Setup error: access key is missing.";
+      console.error("Web3Forms access key was not replaced. Check the build command or paste the key directly.");
+      return;
+    }
+
     statusEl.textContent = "Sending...";
-        fetch("https://api.web3forms.com/submit", {
+    if (sendBtn) sendBtn.disabled = true;
+
+    fetch("https://api.web3forms.com/submit", {
       method: "POST",
       headers: { "Accept": "application/json" },
       body: new FormData(form)
     }).then(function (r) {
-      if (!r.ok) throw new Error();
       return r.json();
     }).then(function (data) {
-      // FormSubmit can answer 200 OK but still refuse the message
-      if (String(data.success) !== "true") throw new Error(data.message);
+      if (!data.success) throw new Error(data.message || "Unknown error");
       form.reset();
       statusEl.textContent = "Message sent. I'll reply soon.";
-    }).catch(function () {
-      statusEl.textContent = "Could not send. Please email me directly.";
+    }).catch(function (err) {
+      console.error("Web3Forms error:", err);
+      statusEl.textContent = "Could not send: " + err.message + ". Please email me directly.";
+    }).finally(function () {
+      if (sendBtn) sendBtn.disabled = false;
     });
   });
 }
