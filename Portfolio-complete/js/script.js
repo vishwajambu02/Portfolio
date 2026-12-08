@@ -194,7 +194,7 @@ if (form) {
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     statusEl.textContent = "Sending...";
-    fetch("https://formsubmit.co/ajax/vishwaj@myyahoo.com", {
+    fetch("https://formsubmit.co/ajax/vishwajambu66@gmail.com", {
       method: "POST",
       headers: { "Accept": "application/json" },
       body: new FormData(form)
