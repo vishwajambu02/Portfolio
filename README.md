@@ -52,11 +52,7 @@ I'm a Computer Science & Engineering student at Parul University, Vadodara, with
 | 📰 **NewsCore** (primary) | AI-powered news aggregator, built independently with Flask, PostgreSQL and the Gemini API. Includes AI summaries, email OTP login and an admin dashboard | [Demo](https://newscore-tejh.onrender.com/) · [Code](https://github.com/vishwajambu02/NewsCore) |
 | 👗 **Daily Drape** | AI outfit recommendation app built with Flask, PostgreSQL and Pollinations.ai | [Demo](https://dailydrape-b4dp.onrender.com) · [Code](https://github.com/vishwajambu02/DailyDrape) |
 
-### NewsCore Preview
 
-| Main Page | Admin Dashboard |
-|---|---|
-| ![NewsCore main page](images/newscore.jpg) | ![NewsCore admin dashboard](images/newscore-admin.jpg) |
 
 ## 🧱 Tech Stack
 
