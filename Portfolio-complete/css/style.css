@@ -258,3 +258,32 @@ footer{padding:30px 20px 40px;text-align:center;color:var(--muted);font-size:15p
   max-width: 640px;
 }
 #form-status { margin: 0; min-height: 1.4em; }
+/* ---------- Contact form ---------- */
+#contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+#contact-form textarea {
+  min-height: 160px;
+  resize: vertical;
+}
+
+#contact-form #send-btn {
+  align-self: flex-start;
+  border: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+#contact-form #send-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+#form-status {
+  margin: 0;
+  min-height: 1.4em;
+  font-size: 0.95rem;
+}
