@@ -17,15 +17,19 @@
 
 ## 👋 About
 
-I'm a third-year Computer Science & Engineering student at Parul University, looking for a software development internship. This repository holds the source code of my personal portfolio website.
+I'm a Computer Science & Engineering student at Parul University, Vadodara, with a focus on full-stack web development. I'm looking for a software development internship. This repository holds the source code of my personal portfolio website.
 
 ## ✨ Features
 
+- 🎬 Animated splash screen in a beige, brown and cream theme
+- ⌨️ Auto-typing role, scroll animations and hover effects
+- 📱 Responsive layout with a mobile menu
 - 📄 View and download my resume
 - 🧩 Skills shown with icons
-- 🚀 Project cards with live demos and source code
+- 🚀 Projects with screenshots, live demos and source code
+- 📊 NewsCore results with its admin dashboard
 - 🎓 Education, certifications and achievements
-- ✉️ Contact form
+- ✉️ Contact form that sends messages to my email
 
 ## 🛠️ Skills
 
@@ -41,12 +45,32 @@ I'm a third-year Computer Science & Engineering student at Parul University, loo
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase,git,github,vscode,aws" alt="PostgreSQL, MySQL, MongoDB, Firebase, Git, GitHub, VS Code, AWS (Beginner)" />
 
-## 📌 Featured Projects
+## 📌 Projects
 
 | Project | Description | Links |
 |---|---|---|
-| 📰 **NewsCore** | AI-powered news aggregator built with Flask, PostgreSQL and the Gemini API | [Demo](https://newscore-tejh.onrender.com/) · [Code](https://github.com/vishwajambu02/NewsCore) |
+| 📰 **NewsCore** (primary) | AI-powered news aggregator, built independently with Flask, PostgreSQL and the Gemini API. Includes AI summaries, email OTP login and an admin dashboard | [Demo](https://newscore-tejh.onrender.com/) · [Code](https://github.com/vishwajambu02/NewsCore) |
 | 👗 **Daily Drape** | AI outfit recommendation app built with Flask, PostgreSQL and Pollinations.ai | [Demo](https://dailydrape-b4dp.onrender.com) · [Code](https://github.com/vishwajambu02/DailyDrape) |
+
+### NewsCore Preview
+
+| Main Page | Admin Dashboard |
+|---|---|
+| ![NewsCore main page](images/newscore.jpg) | ![NewsCore admin dashboard](images/newscore-admin.jpg) |
+
+## 📁 Folder Structure
+
+```
+Portfolio/
+├── index.html
+├── resume.pdf
+├── css/
+│   ├── style.css       # main design
+│   └── projects.css    # projects section
+├── js/
+│   └── script.js       # animations, menu and contact form
+└── images/             # photo, screenshots and skill icons
+```
 
 ## 💻 Run Locally
 
