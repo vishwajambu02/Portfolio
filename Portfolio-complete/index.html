@@ -315,22 +315,22 @@
         </div>
 
         <!-- The form is delivered to your inbox by formsubmit.co -->
-      <form id="contact-form">
-  <!-- Option A: replace with your real key. Option B: leave __WEB3FORMS_KEY__ as is -->
-  <input type="hidden" name="access_key" value="__WEB3FORMS_KEY__">
-  <input type="hidden" name="subject" value="New message from portfolio">
-  <input type="hidden" name="from_name" value="Portfolio Contact Form">
+            <!-- Contact form: delivered to your inbox by Web3Forms -->
+        <form id="contact-form">
+          <input type="hidden" name="access_key" value="PASTE_YOUR_KEY_HERE">
+          <input type="hidden" name="subject" value="New message from portfolio">
+          <input type="hidden" name="from_name" value="Portfolio Contact Form">
 
-  <input type="text" name="name" placeholder="Your name" required>
-  <input type="email" name="email" placeholder="Your email" required>
-  <textarea name="message" placeholder="Message" rows="5" required></textarea>
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="email" name="email" placeholder="Your email" required>
+          <textarea name="message" placeholder="Message" rows="5" required></textarea>
 
-  <!-- spam trap, keep hidden -->
-  <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+          <!-- spam trap, keep hidden -->
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
 
-  <button type="submit" id="send-btn">Send Message</button>
-  <p id="form-status" role="status"></p>
-</form>
+          <button type="submit" id="send-btn" class="button magnetic">Send Message</button>
+          <p id="form-status" role="status"></p>
+        </form>
       </div>
     </section>
   </main>
