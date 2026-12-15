@@ -27,7 +27,7 @@ I'm a Computer Science & Engineering student at Parul University, Vadodara, with
 - 📄 View and download my resume
 - 🧩 Skills shown with icons
 - 🚀 Projects with screenshots, live demos and source code
-- 📊 NewsCore results with its admin dashboard
+- 📊 Admin dashboard screenshots for RepoReview and NewsCore
 - 🎓 Education, certifications and achievements
 - ✉️ Contact form powered by Web3Forms, with messages delivered to my inbox
 
@@ -49,10 +49,10 @@ I'm a Computer Science & Engineering student at Parul University, Vadodara, with
 
 | Project | Description | Links |
 |---|---|---|
-| 📰 **NewsCore** (primary) | AI-powered news aggregator, built independently with Flask, PostgreSQL and the Gemini API. Includes AI summaries, email OTP login and an admin dashboard | [Demo](https://newscore-tejh.onrender.com/) · [Code](https://github.com/vishwajambu02/NewsCore) |
-| 👗 **Daily Drape** | AI outfit recommendation app built with Flask, PostgreSQL and Pollinations.ai | [Demo](https://dailydrape-b4dp.onrender.com) · [Code](https://github.com/vishwajambu02/DailyDrape) |
+| 🔍 **RepoReview** | GitHub repo reviewer, built with Flask, PostgreSQL, the GitHub REST API and the Gemini API. Scores a project out of 100 for recruiters, with a "fix these first" list, email OTP login and an admin dashboard | [Demo](https://reporevieww.onrender.com/) · [Code](https://github.com/vishwajambu02/RepoReview) |
+| 📰 **NewsCore** | AI-powered news aggregator, built independently with Flask, PostgreSQL and the Gemini API. Includes AI summaries, email OTP login and an admin dashboard | [Demo](https://newscore-tejh.onrender.com/) · [Code](https://github.com/vishwajambu02/NewsCore) |
 
-
+More projects are on my [GitHub](https://github.com/vishwajambu02?tab=repositories).
 
 ## 🧱 Tech Stack
 
