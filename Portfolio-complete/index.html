@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vishwa Jambu, Full Stack Developer building AI-powered web apps. B.Tech CSE student at Parul University, Vadodara, available for internships.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vishwa Jambu | Full Stack Developer">
+  <meta property="og:description" content="AI-powered web applications. Available for internships.">
+  <meta name="theme-color" content="#FBF6EC">
+  <title>Vishwa Jambu | Full Stack Developer, AI-Powered Web Apps</title>
+  <!-- Adds the "js" class before the page paints, so animations never flash -->
+  <script>
+    document.documentElement.classList.add("js");
+    // Safety: if script.js ever fails to load, never leave the page hidden
+    setTimeout(function () { document.documentElement.classList.add("ready", "splash-done"); }, 15000);
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/projects.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%237A4A21'/><text x='50' y='66' font-size='46' font-family='serif' text-anchor='middle' fill='white'>VJ</text></svg>">
+</head>
+<body>
+
+  <!-- Splash screen: VJ -> Vishwa Jambu -> typed role -> curtains open -->
+  <div id="splash" aria-hidden="true">
+    <div class="panel top"></div>
+    <div class="panel bottom"></div>
+    <div class="splash-content">
+      <div class="splash-vj" id="splash-vj"><span>V</span><span>J</span></div>
+      <p class="splash-name" id="splash-name"></p>
+      <p class="splash-role" id="splash-role"></p>
+      <div class="splash-line"></div>
+    </div>
+  </div>
+
+  <!-- Background effects -->
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div id="glow"></div>
+
+  <header>
+    <div class="container nav">
+      <a href="#home" class="logo"><span class="logo-mark">VJ</span> Vishwa Jambu</a>
+      <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav id="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <a class="icon" href="https://github.com/vishwajambu02" target="_blank" rel="noopener" aria-label="GitHub"><img src="images/icons/github.svg" alt=""></a>
+        <a class="icon" href="https://www.linkedin.com/in/vishwa-jambu-7a007039b/" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="images/icons/linkedin.svg" alt=""></a>
+      </nav>
+    </div>
+    <div id="progress"></div>
+  </header>
+
+  <main class="container">
+
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="badge" data-anim style="--d:0"><span></span> Open to all tech internships</p>
+        <h1 aria-label="Hi, I'm Vishwa Jambu">
+          <span class="line"><span class="word" style="--d:1">Hi, I'm </span></span>
+          <span class="line"><span class="word shimmer" style="--d:2"><em>Vishwa Jambu</em></span></span>
+        </h1>
+        <p class="role" data-anim style="--d:3"><strong>Full Stack Developer | AI-Powered Web Applications</strong><br>B.Tech CSE Student at Parul University</p>
+        <p class="intro" data-anim style="--d:4">I build scalable, user-focused web applications by combining modern frontend technologies, backend engineering, databases, and AI integrations.</p>
+        <div class="buttons" data-anim style="--d:5">
+          <a class="button magnetic" href="#projects">View Projects</a>
+          <a class="button outline magnetic" href="resume.pdf" download="Vishwa-Jambu-Resume.pdf">Download Resume</a>
+        </div>
+        <div class="links" data-anim style="--d:6">
+          <a href="mailto:vishwajambu66@gmail.com">vishwajambu66@gmail.com</a>
+          <span class="place">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/>
+              <circle cx="12" cy="10" r="2.5"/>
+            </svg>
+            Vadodara, India
+          </span>
+        </div>
+      </div>
+
+      <div class="photo" data-anim style="--d:3">
+        <div class="photo-frame">
+          <img src="images/profile.jpg" alt="Vishwa Jambu">
+        </div>
+        <span class="chip c1">Flask</span>
+        <span class="chip c2">React</span>
+        <span class="chip c3">Node.js</span>
+        <span class="chip c4">PostgreSQL</span>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll down" data-anim style="--d:7"><span></span></a>
+    </section>
+
+    <section id="about" class="reveal">
+      <h2>About Me</h2>
+      <p>I'm a Computer Science &amp; Engineering student at Parul University, Vadodara, with a focus on full-stack web development. I turn ideas into working, deployed products, handling everything from the user interface and backend APIs to databases and deployment.</p>
+      <p class="about-extra">My main projects are RepoReview, which scores how well a GitHub project is presented for recruiters, and NewsCore, an AI-powered news aggregator that I built independently, featuring Gemini-generated summaries, passwordless OTP login and an admin analytics dashboard. I'm seeking a software development internship where I can contribute to real-world products and grow as an engineer.</p>
+    </section>
+
+    <section id="skills" class="reveal">
+      <h2>Skills</h2>
+
+      <h3>Programming</h3>
+      <ul class="tiles">
+        <li><img src="images/icons/javascript.svg" alt="">JavaScript</li>
+        <li><img src="images/icons/python.svg" alt="">Python</li>
+        <li><img src="images/icons/java.svg" alt="">Java</li>
+        <li><img src="images/icons/c.svg" alt="">C</li>
+        <li><img src="images/icons/cplusplus.svg" alt="">C++</li>
+      </ul>
+
+      <h3>Frontend</h3>
+      <ul class="tiles">
+        <li><img src="images/icons/react.svg" alt="">React.js</li>
+        <li><img src="images/icons/html5.svg" alt="">HTML5</li>
+        <li><img src="images/icons/css3.svg" alt="">CSS3</li>
+        <li><img src="images/icons/tailwindcss.svg" alt="">Tailwind CSS</li>
+        <li><img src="images/icons/vitejs.svg" alt="">Vite</li>
+      </ul>
+
+      <h3>Backend</h3>
+      <ul class="tiles">
+        <li><img src="images/icons/nodejs.svg" alt="">Node.js</li>
+        <li><img src="images/icons/express.svg" alt="">Express.js</li>
+        <li><img src="images/icons/flask.svg" alt="">Flask</li>
+      </ul>
+
+      <h3>Databases</h3>
+      <ul class="tiles">
+        <li><img src="images/icons/postgresql.svg" alt="">PostgreSQL</li>
+        <li><img src="images/icons/mongodb.svg" alt="">MongoDB</li>
+        <li><img src="images/icons/mysql.svg" alt="">MySQL</li>
+        <li><img src="images/icons/firebase.svg" alt="">Firebase</li>
+      </ul>
+
+      <h3>AI Integration</h3>
+      <ul class="tiles">
+        <li>Gemini API</li>
+        <li>Pollinations.ai</li>
+        <li>Prompt Engineering</li>
+      </ul>
+
+      <h3>Cloud, Deployment and Tools</h3>
+      <ul class="tiles">
+        <li><img src="images/icons/amazonwebservices.svg" alt="">AWS (Beginner)</li>
+        <li><img src="images/icons/git.svg" alt="">Git</li>
+        <li><img src="images/icons/github.svg" alt="">GitHub</li>
+        <li><img src="images/icons/vscode.svg" alt="">VS Code</li>
+        <li>Render</li>
+        <li>CI/CD</li>
+      </ul>
+
+      <p class="more"><strong>Also:</strong> REST APIs, Gunicorn, APScheduler, Brevo, Chart.js, Data Structures &amp; Algorithms, System Design</p>
+    </section>
+
+    <section id="projects" class="reveal">
+      <h2>Projects</h2>
+      <p class="date note">Live demos may take a minute to load on the first visit.</p>
+
+      <div class="projects">
+
+        <!-- RepoReview: main page, then admin dashboard -->
+        <article class="card project">
+          <div class="project-media">
+            <figure>
+              <a class="browser" href="images/reporeview.jpg" target="_blank" rel="noopener">
+                <span class="browser-bar"><i></i><i></i><i></i></span>
+                <img class="shot" loading="lazy" src="images/reporeview.jpg" alt="RepoReview home page">
+              </a>
+            </figure>
+          </div>
+          <div class="project-info">
+            <p class="date">December 2026</p>
+            <h3>RepoReview</h3>
+            <p class="tech">Flask · PostgreSQL (Neon) · GitHub REST API · Gemini API · Brevo</p>
+            <ul>
+              <li>Paste a public GitHub link and get a score out of 100 across five weighted checks, such as README, setup steps, demo link and clean files.</li>
+              <li>Shows a "fix these first" list, plus optional Gemini-written README wording based on the repo's actual README.</li>
+              <li>Email OTP login, review history to track score improvements, and an admin dashboard with CSV export.</li>
+              <li>Deployed on Render with Gunicorn and GitHub CI/CD.</li>
+            </ul>
+            <div class="links">
+              <a href="https://reporevieww.onrender.com/" target="_blank" rel="noopener">Live demo</a>
+              <a href="https://github.com/vishwajambu02/RepoReview" target="_blank" rel="noopener">Source code</a>
+            </div>
+          </div>
+
+          <!-- RepoReview admin dashboard (add real numbers here later if you want a Results block) -->
+          <div class="project-media result">
+            <figure>
+              <a class="browser" href="images/reporeview-admin.jpg" target="_blank" rel="noopener">
+                <span class="browser-bar"><i></i><i></i><i></i></span>
+                <img class="shot" loading="lazy" src="images/reporeview-admin.jpg" alt="RepoReview admin dashboard">
+              </a>
+              <figcaption>Admin dashboard</figcaption>
+            </figure>
+          </div>
+          <div class="project-info result">
+            <h4>Admin dashboard</h4>
+            <ul>
+              <li>Private page, readable only by the admin account and checked on the server for every request.</li>
+              <li>Shows total users, new and active users, repos reviewed, and a searchable user table.</li>
+              <li>Lists recent reviews with their scores, and exports the user list as CSV.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- NewsCore: main page, then results -->
+        <article class="card project">
+          <div class="project-media">
+            <figure>
+              <a class="browser" href="images/newscore.jpg" target="_blank" rel="noopener">
+                <span class="browser-bar"><i></i><i></i><i></i></span>
+                <img class="shot" loading="lazy" src="images/newscore.jpg" alt="NewsCore main page">
+              </a>
+            </figure>
+          </div>
+          <div class="project-info">
+            <p class="date">June 2026</p>
+            <h3>NewsCore</h3>
+            <p class="tech">Flask · PostgreSQL (Neon) · Gemini API · Brevo · APScheduler</p>
+            <ul>
+              <li>Built independently over about 1.5 months; ingests RSS feeds on a schedule.</li>
+              <li>Used the Gemini API to generate two summary formats per article, for a quick or detailed read.</li>
+              <li>Replaced passwords with email OTP login, and added an admin dashboard with login analytics.</li>
+              <li>Deployed on Render with Gunicorn and GitHub CI/CD.</li>
+            </ul>
+            <div class="links">
+              <a href="https://newscore-tejh.onrender.com/" target="_blank" rel="noopener">Live demo</a>
+              <a href="https://github.com/vishwajambu02/NewsCore" target="_blank" rel="noopener">Source code</a>
+            </div>
+          </div>
+
+          <!-- NewsCore result: admin dashboard -->
+          <div class="project-media result">
+            <figure>
+              <a class="browser" href="images/newscore-admin.jpg" target="_blank" rel="noopener">
+                <span class="browser-bar"><i></i><i></i><i></i></span>
+                <img class="shot" loading="lazy" src="images/newscore-admin.jpg" alt="NewsCore admin dashboard">
+              </a>
+              <figcaption>Admin dashboard</figcaption>
+            </figure>
+          </div>
+          <div class="project-info result">
+            <h4>Results</h4>
+            <ul>
+              <li>Collected 13,000+ articles, with all 20 news sources active.</li>
+              <li>Recorded 1,500+ site visits on the live app.</li>
+              <li>One dashboard to manage users, subscribers, articles and RSS sources, with category and sentiment breakdowns.</li>
+            </ul>
+          </div>
+        </article>
+
+        <p class="more-projects">I have more projects on my <a href="https://github.com/vishwajambu02?tab=repositories" target="_blank" rel="noopener">GitHub</a>. See them there.</p>
+
+      </div>
+    </section>
+
+    <section id="education" class="reveal">
+      <h2 class="center">Education &amp; Certifications</h2>
+      <p class="center lead">My studies, courses and milestones.</p>
+
+      <div class="columns">
+        <div>
+          <h3>Academic Timeline</h3>
+          <ol class="timeline">
+            <li><span class="year">2024 – 2028</span><br><strong>B.Tech, Computer Science &amp; Engineering</strong><br>Parul University, Vadodara</li>
+            <li><span class="year">2024</span><br><strong>Class XII (GSEB)</strong><br>G.N.F.C. Narmada Vidyalaya, Bharuch</li>
+            <li><span class="year">2022</span><br><strong>Class X (GSEB)</strong><br>G.N.F.C. Narmada Vidyalaya, Bharuch</li>
+          </ol>
+        </div>
+
+        <div>
+          <h3>Certifications</h3>
+          <div class="card item">
+            <span class="year">2025</span>
+            <h4>Introduction to Microsoft Azure &amp; Cloud Computing</h4>
+            <p>Parul University, Value Added Course</p>
+          </div>
+          <div class="card item">
+            <span class="year">2025</span>
+            <h4>Web Development using React.js</h4>
+            <p>Parul University, Value Added Course</p>
+          </div>
+
+          <h3>Events &amp; Participation</h3>
+          <div class="card item">
+            <span class="year">2026</span>
+            <h4>AWS Community Day</h4>
+            <p>Participant, learning about AWS and cloud practices.</p>
+          </div>
+
+          <h3>Key Achievements</h3>
+          <div class="card item">
+            <h4>Two deployed full-stack applications</h4>
+            <p>RepoReview and NewsCore, both live on Render.</p>
+          </div>
+          <div class="card item">
+            <h4>13,000+ articles collected</h4>
+            <p>Through NewsCore, from 20 news sources.</p>
+          </div>
+          <div class="card item">
+            <h4>AI and authentication in production</h4>
+            <p>Gemini API summaries, email OTP login and admin analytics.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="reveal">
+      <h2 class="center">Get In Touch &amp; Resume</h2>
+      <p class="center lead">Have an internship or full-stack project? Send a message or view my resume.</p>
+
+      <div class="columns">
+        <div>
+          <h3>Contact Details</h3>
+          <div class="card info">
+            <div><small>Email</small><a href="mailto:vishwajambu66@gmail.com">vishwajambu66@gmail.com</a></div>
+            <button type="button" class="copy" data-copy="vishwajambu66@gmail.com">Copy</button>
+          </div>
+          <div class="card info">
+            <div><small>Location</small>Vadodara, Gujarat, India</div>
+          </div>
+          <div class="card info">
+            <div><small>Profiles</small><a href="https://www.linkedin.com/in/vishwa-jambu-7a007039b/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/vishwajambu02" target="_blank" rel="noopener">GitHub</a></div>
+          </div>
+          <div class="buttons">
+            <a class="button magnetic" href="resume.pdf" target="_blank" rel="noopener">View Resume</a>
+            <a class="button outline magnetic" href="resume.pdf" download="Vishwa-Jambu-Resume.pdf">Download</a>
+          </div>
+        </div>
+
+        <!-- Contact form: delivered to your inbox by Web3Forms.
+             __WEB3FORMS_KEY__ is replaced by Render's build command with the WEB3FORMS_KEY variable -->
+        <div>
+          <h3>Send a Message</h3>
+          <form id="contact-form">
+            <input type="hidden" name="access_key" value="__WEB3FORMS_KEY__">
+            <input type="hidden" name="subject" value="New message from portfolio">
+            <input type="hidden" name="from_name" value="Portfolio Contact Form">
+
+            <input type="text" name="name" placeholder="Your name" required>
+            <input type="email" name="email" placeholder="Your email" required>
+            <textarea name="message" placeholder="Message" rows="5" required></textarea>
+
+            <!-- spam trap, keep hidden -->
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+            <button type="submit" id="send-btn">Send Message</button>
+            <p id="form-status" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">© 2026 Vishwa Jambu · Vadodara, Gujarat, India</footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
